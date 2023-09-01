@@ -12,4 +12,4 @@ If you are using Visual Studio 2022, you need to disable `Use .Net Core Scriptin
 > Reset VS2022 or right-click `F# Interactive` window and select `Reset Interactive Session`.
 
 If you are using Daxif v5.1.1 or later (maybe as low as v4.7.2) the vm image `windows-2019` wont work
-> Use the vm image `windows-2022` or `windows-latest` instead and use the fsi.exe provided by `Visual Studio 2022` located at this path: `C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools\fsi.exe
+> Use the vm image `windows-2022` or `windows-latest` instead and use the fsi.exe provided by `Visual Studio 2022` located at this path: `C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools\fsi.exe`
